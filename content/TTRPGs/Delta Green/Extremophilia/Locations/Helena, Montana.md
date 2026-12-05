@@ -1,0 +1,3 @@
+- Capital of Montana
+- Not that large of a city. Think of it like something like Ipoh or Seremban.
+- You can see impressive 19th century Victorian architecture from the Gold Rush era when millionaires used to lived here in Helena.

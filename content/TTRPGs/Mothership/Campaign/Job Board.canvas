@@ -1,0 +1,6 @@
+{
+	"nodes":[
+		{"id":"cc14288447ba5ccf","type":"text","text":"# Job Board\n\n| Job                                            | Pay                                | Client            | Location              |\n| ---------------------------------------------- | ---------------------------------- | ----------------- | --------------------- |\n| Investigate what happened to Greta Base        | 1 month + 1 month Hazard (x3)      | [[Ploalos Group]] | Samsa 4               |\n| Receive Artifact 21 from Daedalus Robotics Lab | 1 month + 3 months Hazard pay (x2) | Jensen-Hung Corp  | Daedalus Robotics Lab |\n| Retrieve samples of lab-meat tissues in lab    | 1 million credits if found sample  | Weyes-Kroger Corp | Carmine               |\n\n","x":-540,"y":-440,"width":745,"height":476}
+	],
+	"edges":[]
+}

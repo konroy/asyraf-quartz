@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"c4a46ee650bfedb9","type":"file","file":"Last Things Lasts/Opening.md","x":-420,"y":-220,"width":780,"height":740},
+		{"id":"34c0cce3be0d6678","type":"file","file":"Last Things Lasts/Locations/Post Office.md","x":640,"y":-240,"width":680,"height":640},
+		{"id":"2b2e16874bc96579","type":"file","file":"Last Things Lasts/Locations/Baughman_s Apartment.md","x":1720,"y":-280,"width":1000,"height":960},
+		{"id":"a0f4034ea20d2a3c","type":"file","file":"Last Things Lasts/Mrs Janowitz.md","x":1880,"y":-920,"width":720,"height":360},
+		{"id":"8948852ad6bec177","type":"file","file":"Last Things Lasts/Handouts/Dossier on Baughman.md","x":780,"y":-840,"width":400,"height":400},
+		{"id":"06b4cb42bb7686cd","type":"file","file":"Last Things Lasts/The Thing In The Tank.md","x":5120,"y":-539,"width":1568,"height":1348},
+		{"id":"e0fb841cd3eee4bd","type":"file","file":"Last Things Lasts/Locations/Septic Tank.md","x":4480,"y":-120,"width":400,"height":400},
+		{"id":"ff05d95148132b9d","type":"file","file":"Last Things Lasts/Conclusion.md","x":5510,"y":-1200,"width":789,"height":369},
+		{"id":"0e9d19240d8df727","type":"file","file":"Last Things Lasts/Footlocker.md","x":3214,"y":840,"width":1106,"height":560},
+		{"id":"1176fc7b4f9af4f9","type":"file","file":"Last Things Lasts/Handouts/Baughman_s Note.md","x":2580,"y":840,"width":400,"height":400},
+		{"id":"a5984e988c7b9574","type":"file","file":"Last Things Lasts/Locations/Rural Cabin.md","x":3140,"y":-380,"width":1100,"height":1160},
+		{"id":"e1dc34d03447f2f2","type":"file","file":"Attachments/Pasted image 20250722161356.png","x":5120,"y":860,"width":808,"height":491},
+		{"id":"93b16997d82c0ab4","type":"file","file":"Attachments/Pasted image 20250802155725.png","x":6000,"y":860,"width":1535,"height":309}
+	],
+	"edges":[
+		{"id":"f3823c9844f75154","fromNode":"c4a46ee650bfedb9","fromSide":"right","toNode":"34c0cce3be0d6678","toSide":"left"},
+		{"id":"28366d1048bf6d0a","fromNode":"34c0cce3be0d6678","fromSide":"right","toNode":"2b2e16874bc96579","toSide":"left"},
+		{"id":"2e683af238b81d3f","fromNode":"2b2e16874bc96579","fromSide":"top","toNode":"a0f4034ea20d2a3c","toSide":"bottom"},
+		{"id":"638544e260f91c03","fromNode":"34c0cce3be0d6678","fromSide":"top","toNode":"8948852ad6bec177","toSide":"bottom"},
+		{"id":"855cfcd1c2190a41","fromNode":"0e9d19240d8df727","fromSide":"left","toNode":"1176fc7b4f9af4f9","toSide":"right"},
+		{"id":"631133b4d0eeed7b","fromNode":"2b2e16874bc96579","fromSide":"right","toNode":"a5984e988c7b9574","toSide":"left"},
+		{"id":"0cf2111a54ff7024","fromNode":"a5984e988c7b9574","fromSide":"right","toNode":"e0fb841cd3eee4bd","toSide":"left"},
+		{"id":"0b1918864549f1c4","fromNode":"e0fb841cd3eee4bd","fromSide":"right","toNode":"06b4cb42bb7686cd","toSide":"left"},
+		{"id":"6fdb14937cb6eb3e","fromNode":"06b4cb42bb7686cd","fromSide":"top","toNode":"ff05d95148132b9d","toSide":"bottom"},
+		{"id":"df3f8e3525a423f6","fromNode":"a5984e988c7b9574","fromSide":"bottom","toNode":"0e9d19240d8df727","toSide":"top"}
+	]
+}

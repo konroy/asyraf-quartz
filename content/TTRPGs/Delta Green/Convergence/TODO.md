@@ -1,0 +1,7 @@
+- [ ] Map for Town Hall (nah)
+- [ ] Stud Farm (mystery quest)
+- [ ] Import some backup characters
+- [ ] Billy Bob and Jimmy John character
+- [x] PhenomenX convergence
+- [x] Grey encounter convergence
+- [x] Country Bunker

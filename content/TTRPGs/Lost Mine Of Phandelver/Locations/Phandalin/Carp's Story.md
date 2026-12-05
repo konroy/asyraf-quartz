@@ -1,0 +1,8 @@
+- Carp, spirited and precocious halfling lad about 10 years.
+- Enchanted by being adventurers
+- Was playing around [[Tresendar Manor]] and found a secret tunnel.
+- Big ugly bandits come out of the tunnel!
+- Didn't see me but it was close
+- Thinks there is a secret lair.
+- Take the PCs to the location
+- Leads to [[Tresendar Manor]]'s Area 8

@@ -1,0 +1,1 @@
+- As you arrive, you can see the front door with the mark still there. However the effluvia has been removed and leaves only the outline of the mark.

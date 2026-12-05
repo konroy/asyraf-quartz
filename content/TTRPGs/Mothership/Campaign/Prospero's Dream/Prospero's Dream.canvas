@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"0c9ccbaeb810522b","type":"text","text":"## The Basics\n- Massive space station\n\t- Around 8 million people\n\t- Famous pirate dock \n\t- Crime rampart\n- Operated by the [[Novos]]\n- - Massive space station\n\t- Around 8 million people\n\t- Famous pirate dock \n\t- Crime rampart\n- Operated by the [[Novos]]\n\t- leaded by [[Yandee]]\n- Backed by [[Tempest Mercenary Company]]\n- Sell [[Sycorax]]\n- Supplied by [[The Solarian Church]]\n- Distributed by [[Teamster Local 32819L]]","x":-1100,"y":-760,"width":400,"height":480},
+		{"id":"3c0908aad4168f54","type":"text","text":"## How do you board the station?\n- Ships Class-3 lower go dry dock\n\t- Ships are attached and locked into station via crane\n\t- Else go to [[Dry Docks.canvas|Dry Docks]] to repair\n- Any thing above moored to station and a shuttle ship will come for them\n\n- Require an up to date manifest \n- IDs are checked upon entry\n\t- Searches from customs or worse, arrest\n- Sent to The Court\n\t- Losing means death or sent to The Choke","x":-688,"y":-760,"width":448,"height":480},
+		{"id":"f900aa55b34ce2e8","type":"text","text":"## What happens when the crew boards?\n- Leaded to a Clean Room\n- Squad of Q-team strip and search and spray hose them\n\n- After issued an O2 credstick.\n\t- Wallet, passport, locator within the station\n","x":-220,"y":-760,"width":400,"height":480},
+		{"id":"7996a54200931f61","type":"file","file":"Attachments/Pasted image 20241116163214.png","x":-200,"y":-480,"width":400,"height":161},
+		{"id":"5b51f9d1d682b41d","type":"file","file":"Attachments/Pasted image 20241116163222.png","x":-1100,"y":-240,"width":560,"height":615},
+		{"id":"f62fa02b80024ecf","type":"file","file":"Attachments/Prospero_clean.png","x":260,"y":-936,"width":600,"height":656},
+		{"id":"f4f0f3bd1f21036b","type":"file","file":"Attachments/Pasted image 20241116182335.png","x":920,"y":-910,"width":983,"height":1260},
+		{"id":"f93dea2c620c7942","type":"file","file":"Attachments/image.png","x":-464,"y":224,"width":400,"height":252},
+		{"id":"1695e75c2aad967a","type":"file","file":"Attachments/FhfflSeXgAErToX.jpg","x":-60,"y":-1200,"width":260,"height":400},
+		{"id":"96c1a97957c622ce","type":"file","file":"Attachments/dgy4bqsrhka71.png","x":-404,"y":-1200,"width":280,"height":399},
+		{"id":"45df9b19223c5b75","type":"file","file":"Attachments/APOFLaws.png","x":-864,"y":-1050,"width":400,"height":250},
+		{"id":"7621d8988a4333ff","type":"file","file":"Attachments/Great Ring Metro.drawio.png","x":280,"y":-1715,"width":460,"height":715},
+		{"id":"13889cf7755a1499","type":"file","file":"Attachments/Pasted image 20241116163248.png","x":-464,"y":-240,"width":1197,"height":440}
+	],
+	"edges":[]
+}

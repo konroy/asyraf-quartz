@@ -1,0 +1,11 @@
+- Closed to all but park rangers
+- Gate locked and topped with barbed wires
+- Athletics at -20%
+	- Failure: 1d4-1 Luck roll
+		- Failure: Tumbles 40 meters into the water below 1d10 damage
+- Operating the the spillway need Craft(Mechanics) at 50%/ INT test at -40%
+	- Can cause a flash flood in the valley
+	- Anyone on ground Athletics at -20% or Luck
+		- swept away and smashed by trees or debris for 1d20
+		- 0/1d4-1 SAN for helplessness
+		- [[The Stranger]] retreats

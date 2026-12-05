@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"9cbd7e9dd567015c","type":"file","file":"Attachments/Pasted image 20241116161838.png","x":-560,"y":-400,"width":400,"height":262},
+		{"id":"b351b12aa81d2ec5","type":"file","file":"Attachments/Pasted image 20241116161847.png","x":-560,"y":-100,"width":400,"height":228},
+		{"id":"b21b89ff608f1e16","type":"file","file":"Attachments/Pasted image 20241116161927.png","x":-100,"y":-308,"width":400,"height":340},
+		{"id":"5e4052cda44ef310","type":"file","file":"Attachments/Pasted image 20241116161953.png","x":340,"y":-340,"width":380,"height":1080},
+		{"id":"69a95e24e9bd08f2","type":"file","file":"Attachments/Pasted image 20241116162012.png","x":-100,"y":100,"width":399,"height":400},
+		{"id":"ce5f2e0e123658a5","type":"file","file":"Attachments/Pasted image 20241116162032.png","x":800,"y":-662,"width":1030,"height":1524},
+		{"id":"16ba18f456fa59ba","type":"text","text":"Dockmaster is [[Loshe]] and is helped by his stepson [[Gray]]","x":-100,"y":-492,"width":280,"height":92}
+	],
+	"edges":[
+		{"id":"55c9070197744963","fromNode":"16ba18f456fa59ba","fromSide":"right","toNode":"5e4052cda44ef310","toSide":"top"}
+	]
+}

@@ -1,0 +1,4 @@
+- Redbrands are a problem
+- Loiter around [[The Sleeping Giant]] and have a base under [[Tresendar Manor]]
+- Offer 100gp to eliminate their leader [[Glasstaff]]
+- DC 15 Insight to see that she has ulterior motives

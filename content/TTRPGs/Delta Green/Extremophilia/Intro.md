@@ -1,0 +1,9 @@
+- Everyone roll POW. Pick highest.
+- Deserts and waste. Cactuses and tumbleweeds.
+- In the blackest of nights, on an empty rundown highway. You see a a car speeding. We zoom in and you see a figure of a woman crying and screaming.
+- There's an unexpected turn. The car loses control and crashes into a lamp post.
+- Few moments pass by. The woman emerges from the car and is holding something... you can't seem to figure out what it is.
+- She limps towards the open desert for what seems hours.
+- Finally she looks up and you can see a glimpse of a smile. 
+- Suddenly a bright flash... and AGENT wakes up to the CALL.
+	- Gain 1d4 Unnatural.

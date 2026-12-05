@@ -1,0 +1,10 @@
+- Find out any disabilities on Agents (eyesights, smoking, etc)
+- Decrease Migo Count -> 3
+- Where to go first?
+	- Sheriff
+	- Shut in
+	- Family
+- Put the spray earlier like day 2
+- Big dilemma of shutting everything down will kill people
+- Play with missing time
+	- Harder to play with my number of players

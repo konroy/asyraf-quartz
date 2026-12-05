@@ -1,0 +1,7 @@
+- Remove any evidence of Clyde Baughman involvement to DG
+- Maybe call their case officer, they will ask them to drop them off at a Green Box nearby. Green Box 209
+- An old storage unit just outside the city.
+- While otw we listen to the radio, you hear a news report about an arson of a refugee camp. Dozens of burned bodies of women and child are reported at the scene. 
+- As the players approach the storage unit; OSCAR pulls his gun to the players, demanding who they are
+- Players see OSWALD slumping on the wall; clearly injured
+- And finally OPHELIA naked under sheets in pain sakit perut

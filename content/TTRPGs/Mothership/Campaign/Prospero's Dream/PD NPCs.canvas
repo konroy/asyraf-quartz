@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"b097a6652d928fb9","type":"file","file":"Attachments/image 1.png","x":-520,"y":-380,"width":309,"height":400},
+		{"id":"6e75996fd322d647","type":"file","file":"Attachments/image 2.png","x":-180,"y":-380,"width":309,"height":400},
+		{"id":"ebf5c2a39d4c8802","type":"file","file":"Attachments/image 3.png","x":160,"y":-380,"width":309,"height":400},
+		{"id":"2c27f5e5069cbfbc","type":"file","file":"Attachments/Pasted image 20241124020637.png","x":-520,"y":60,"width":989,"height":719}
+	],
+	"edges":[]
+}

@@ -1,0 +1,11 @@
+![[spivy.jpg]]
+- 18 year old white kid. 
+- Only kid of Rich and [[Angel Spivey]]
+- Finished high school not long ago. Got a job at an auto plant about an hour away from Groversville
+- Wearing sneakers, blue jeans and a Nirvana t-shirt
+- Anybody with HUMINT or Medicine at 20% can tell Sedated. Gagged and bound with metal clamps to a surgery bed. 
+- Is flanked by 3 fbi agents with assault rifles.
+- Will start to moan in pain
+- Is genuinely scared and more so to the pain
+- Wants the pain to stop
+- Will mention his gf [[Jane Allen]]

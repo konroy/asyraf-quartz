@@ -1,0 +1,3 @@
+https://docs.google.com/document/d/1nRHhkihTpOhabXN5OEML4RPDnDXwjj3RDzBrfx4hAhs/edit?tab=t.0
+
+Description: Grace is a physically unimposing woman, standing at only 4’9” and affecting a “vaguely bookish bureaucrat” vibe. She’s gone gray early, but the colleagues think it suits her personality. She exudes quiet competence, and her pleasantly monotone voice has a calming quality. She always seems like she’s trying to help as best she can, and she usually is. Only the very perceptive can detect her hidden anxiety, mild paranoia, and obsession with contamination.

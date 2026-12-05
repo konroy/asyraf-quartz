@@ -1,0 +1,8 @@
+- Might get the attention of the CDC
+	- Because of the negative press Groversville got due to UFO they will be very hard to persuade on a quarantine
+	- Persuade at -40%
+		- Decrease due to evidence and need evidence as well
+		- MJ12 will try to intercept the evidence themselves 
+			- Anything going out of Groversville they will steal and sabotage
+	- If succeed then they send the National Guard to close down the place
+	- Migo start to leave

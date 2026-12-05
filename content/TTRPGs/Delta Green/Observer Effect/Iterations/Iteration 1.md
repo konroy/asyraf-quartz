@@ -1,0 +1,17 @@
+- Tuesday morning, 9am
+- Mundane tasks with bonds either in Chicago or nearby
+- All of a sudden you scream in agony; SAN 1/1d6
+- You somehow feel like you forgot something; something like you experienced a nightmare and now you're quickly forgetting about it.
+- Anybody that didn't go temporarily insane can try to remember the details
+	- If any agents didn't try tell them that remembering feels like a bad idea.
+	- One may recall a bone-jarring sound like pulsing thunder that shook you down to the core.
+	- Another might recall screaming horrified into a phone
+	- Another might recall a deep perfect darkness that slowly resolves into weird writhing shapes
+	- These glimpses seems innocuous but you sense something worse far deeper
+	- SAN 0/1d4, failing add Unnatural
+		- Unnatural test: Now you hear weird sounds of music - of trumpets and flutes; they seem otherworldly, like the tempo is off but its pleasant? You begin to dance
+- Anyone with a Bond might take bond damage CHA test. Failure cost the bond 1d4
+- Obvious to see that was some sort of panic attack
+- An hour later around 10am each agents gets a phone call
+	- Its urgent. Meet at 15:00 in downtown Chicago. Here is the address. 
+- See [[Observer Effect/The Briefing|The Briefing]] 

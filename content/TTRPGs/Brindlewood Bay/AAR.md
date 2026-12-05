@@ -1,0 +1,19 @@
+# Session 1
+- Dad Overboard
+- Sheriff Wyman, Albert Krause dead
+- Went downstairs, met [[Corinne Whateley]] also Chappel Roan is goth cashier
+- Went to the marina to checkout the location of body found 
+	- An expensive diamond earring, its mate missing.
+- Met with [[Isaiah Langmore]]
+	- A wristwatch set to the wrong time.		
+- Go to the fish market, meet Ettienne
+	- Inspected the body of Albert 
+		- A love letter from a young military vet	
+	- Also weird ass fish
+- Gone to the yatch
+	- Muriel gone to the office
+		- Found Sara 
+		- Documents that call into question the paternity of a child.		
+- End on a void clue:
+- At inspection, ﬁrst, the growling, the sound repetitive of chanting noise coming of some from  machine, somewhere but upon dark and further down below.
+- Recap: Out of the corner of your eye you see a black robbed figure. 

@@ -1,0 +1,4 @@
+**Hetch Hetchy** is a valley, reservoir, and water system in [California](https://en.wikipedia.org/wiki/California "California") in the [United States](https://en.wikipedia.org/wiki/United_States "United States"). The glacial **Hetch Hetchy Valley** lies in the northwestern part of [Yosemite National Park](https://en.wikipedia.org/wiki/Yosemite_National_Park "Yosemite National Park") and is drained by the [Tuolumne River](https://en.wikipedia.org/wiki/Tuolumne_River "Tuolumne River"). For thousands of years before the arrival of settlers from the United States in the 1850s, the valley was inhabited by [Native Americans](https://en.wikipedia.org/wiki/Native_Americans_in_the_United_States "Native Americans in the United States") who practiced subsistence hunting-gathering.
+
+![[Hetch Hetchy Reservoir-20241019111843594.webp]]
+![[Hetch Hetchy Reservoir-20241019111850512.webp|620]]

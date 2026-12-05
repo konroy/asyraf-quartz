@@ -1,0 +1,4 @@
+- Agents receives a voice mail from WOLF
+- "Hey its W here. Boss said to not cook that meats today. You know all that meat you were going to cook? Put it on ice and store it in the garage. You know that garage out back you visited the other day? He'll pick it up tomorrow. Thanks"
+- INT roll to real between the lines
+	- Collect the dead bodies and find a way to store them safely in a Green Box for collection later.

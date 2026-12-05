@@ -1,0 +1,6 @@
+- Though they are poor she have a family heirloom worth something
+- When she was a little girl they lived in [[Thundertree]]
+- Fled after the undead overran the place 
+- Family had a herb and alchemy shop
+- Emerald necklace hidden and left behind (200gp)
+- TODO: Note it with [[Thundertree]] Herbalist shop

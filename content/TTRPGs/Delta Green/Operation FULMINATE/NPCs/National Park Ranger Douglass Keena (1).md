@@ -1,0 +1,3 @@
+- Leader and most senior of the rangers at the station.
+- Will not mess with the investigation unless forced to
+- Wants to protect people 

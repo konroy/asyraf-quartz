@@ -1,0 +1,6 @@
+- Battle of Phandalin 
+- [[Glasstaff]] unconscious (kidnapped by Zhentarim)
+- Fake Droop died
+- Droop will appear again afterwards!
+- Onto Thundertree or [[Wave Eco Cave.excalidraw]]
+- 

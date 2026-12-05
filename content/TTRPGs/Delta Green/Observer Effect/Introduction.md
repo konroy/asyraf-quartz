@@ -1,0 +1,5 @@
+- Retcon a bit from last session
+	- You get a call from [[Case Officer WOLF]] If you want the truth, I am willing to give it. This line is not secured. I will contact you back -WOLF
+- Everything is off books. You need to make up excuses from work and also with your bonds as well. Would like to incorporate your bonds to go onto this trip if possible.
+- Scenes of your Agents with bonds in Chicago.
+- TODO: specific scenes with the agents and bonds

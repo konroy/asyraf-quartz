@@ -1,0 +1,3 @@
+- Be more direct
+- Cut down on the NPCs
+- Secret rolls for infection

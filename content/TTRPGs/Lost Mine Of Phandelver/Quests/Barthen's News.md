@@ -1,0 +1,2 @@
+- If asked [[Elmar Barthen]] about business, tells them about the Redbrands that have been going around.
+- If seem to do something about it, they frequent [[The Sleeping Giant]] tap house.

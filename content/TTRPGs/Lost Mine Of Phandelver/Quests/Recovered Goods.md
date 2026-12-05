@@ -1,0 +1,2 @@
+- If return stolen goods found in [[Cragmaw Hideout]]
+	- [[Linene Graywind]] will give them 50 gp and promise to help them in any way

@@ -1,0 +1,8 @@
+- External security hut stands outside
+- Equipped with landline phone and security cam monitors
+	- Phone connects to [[Dr. Jamie Campbell]] and inside [[Security Hut]]
+- Manning the gatehouse is [[Security Guard Henry Gonzales]]
+- Alertness to see that all sides of the vehicle is filmed by obscured security cams.
+- Guard comes out and collect IDs
+- The guard returns once confirmed with Campbell and the gates slides open.
+- Gonzales does not let the agents inspect anything in the gatehouse unless given permission by Campbell.

@@ -1,0 +1,3 @@
+- Qelline has a longtime friend a druid named [[Reidoth]]. 
+- If PCs are trying to find specific areas like [[Cragmaw Castle]] or [[Wave Echo Cave]] she suggest visit [[Reidoth]].
+- Tells them he is in the ruined town of [[Thundertree]], just west of Neverwinter Woods.

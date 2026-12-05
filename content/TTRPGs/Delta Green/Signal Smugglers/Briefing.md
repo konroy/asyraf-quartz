@@ -1,0 +1,11 @@
+- Cut to a dingy post office meeting room in LA
+- [[Signal Smugglers/NPCs/Agent OSWALD]] is your handler
+- Briefed what happened during Introduction
+- Asked to go to [[Junkie Apartment]] or [[Green Box]] (todo)
+- If Ted is killed
+	- Place is a crime scene
+	- Worm is gone, dissipated into cosmic rays
+	- Medicine finds his nerve channels scrambled, repurposed somehow 
+	- Autopsy with Biology or SIGINT identifies "radar organ" in his pineal gland; that somehow broadcasts signals
+- If not killed
+	- Sealed as a biohazard; worm still inside

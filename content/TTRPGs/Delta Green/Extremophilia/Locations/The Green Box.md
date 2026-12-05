@@ -1,0 +1,15 @@
+- About 12km southeast of Helena in the woods. 
+- A winding drive from the highway turns into a dirt road past some ranch-style houses.
+- Your drive seems to stop at a dead end. You see a rundown house and an elderly woman sitting on the porch. You look onto your GPS and it seems like you need to carry on on foot.
+- [[Youkin Family]]
+- Search unless have metal detector
+- You see some sort of overgrown small hill. It seems like there is a door on it locked with a padlock. 
+- STR roll or a crowbar. Even can lockpick. 
+- As you open the door you've instantly hit with the smell of dust. It seems like its been a while since this Green Box was visited.
+- You see a small storm shelter packed with shelves of stuff. Think of it like a bigger wardrobe room.
+- As you search the shelter you find.
+	- » Six thermite grenades in a crumbling wooden shipping crate. An Agent with any Demolitions, Heavy Weapons, or Military Science skill knows these are not high explosives, but are meant to destroy materiel such as engine blocks and armored doors. They can be used underwater. (Base Range n/a, Lethality 25%, Kill Radius 1 m, Armor Piercing 10.)
+	- A 19th-century knife that shimmers oddly in the light. It is completely incapable of cutting through living things, and passes through inanimate objects without interacting with them, but it can deal damage to incorporeal entities (1d10). The hilt are perfectly corporeal (and thus why it can be wielded in the first place).
+	- Seven full rolls of rather rough looking toilet paper. Someone has unwound them, filled both sides of every sheet with extracts from the book "The Revelations of Glaaki" in tiny, spidery handwriting, then rewound them onto the cardboard tube. (Average 28 weeks to study and comprehend; Cthulhu Mythos +10%; Sanity Loss 1D4/2D6)  An empty cardboard tube is nearby. Written on it in black ballpoint: "Sorry. Didn't know what it was til after I went. ~ F"
+	- A set of British Army ECBA (Enhanced Combat Body Armor) in desert camouflage. In the pockets which would hold strike plates (back and front) for protection against high velocity projectiles are two hardback copies of Peter F. Hamilton’s 1997 novel The Neutronium Alchemist. Armor value: 4, or 3 after the first use destroys the books.
+	- A 1980s tape deck containing a tape labeled “Star People.” The battery compartment is ruined due to leaky old batteries, but it has an adapter cord to be plugged into a power socket. See [[Star People Tape]]

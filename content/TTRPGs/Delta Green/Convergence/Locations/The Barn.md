@@ -1,0 +1,20 @@
+![[1_4841481.jpg]]
+- Around 2-3 Migo in the barn
+- Would turn on the kill-switch when dekat
+- Barn looks normal from the inside, the upstairs of it seems to have a sizable hole in it
+- The door seems to be sealed shut by some sort of spray
+- Using a ladder or ropes thru the hole is one of the ways into it.
+- Inside you see:
+	- Number of strange instruments
+	- Alien lights, tubes of transparent liquid, one of witch includes a young man(dead)
+	- Several operating tables
+	- Holograms shimmer in the air
+	- A large enclosed vat includes large quantities of that protomatter you say
+- Stealth check
+	- If watch for more than 10 minutes
+		- See take protomatter from the vat and another takes the young man's dead body
+		-  They begin anoperation aimed at replacing those cells most damaged by deadly trauma with protomatter, attempting to bring the boy back to life. 
+		- 1/1d6 SAN to watch in entirety (for hours), 0/1 if turn away
+		- Experiment fails
+- Greys stop moving if kacau
+- Destroying the barn will make them take damage/ always have at least 1 migo left if injured

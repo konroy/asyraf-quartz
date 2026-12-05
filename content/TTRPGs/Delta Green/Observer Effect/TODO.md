@@ -1,0 +1,3 @@
+- Agent Renko involvement
+- ~~Agent PALMA sheet~~ Use RANDOLPH instead
+- Print handouts

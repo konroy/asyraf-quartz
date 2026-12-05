@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"caca79c15621b5e0","type":"file","file":"Attachments/Pasted image 20241124135105.png","x":-420,"y":-460,"width":980,"height":740},
+		{"id":"f5841ac6bdef8c8f","type":"file","file":"Attachments/Pasted image 20241124135349.png","x":-1000,"y":-460,"width":500,"height":834},
+		{"id":"334c156be009f1a6","type":"file","file":"Attachments/Pasted image 20241124135402.png","x":-1000,"y":-1160,"width":432,"height":660},
+		{"id":"77c3a4a00c23aed9","type":"file","file":"Attachments/Pasted image 20241124135421.png","x":-420,"y":-725,"width":400,"height":225},
+		{"id":"0337dfeb04b7a1c3","type":"file","file":"Attachments/Pasted image 20241124135439.png","x":40,"y":-649,"width":400,"height":149},
+		{"id":"e2cedfaa1fbe5346","type":"file","file":"Attachments/Pasted image 20241124135455.png","x":600,"y":-500,"width":400,"height":193},
+		{"id":"a7fb1bce525576d1","type":"file","file":"Attachments/Pasted image 20241124135509.png","x":-420,"y":320,"width":400,"height":269},
+		{"id":"49b6ef0f2d08a85a","type":"file","file":"Attachments/Pasted image 20241124135524.png","x":20,"y":320,"width":399,"height":126},
+		{"id":"b88660c04d039386","type":"file","file":"Attachments/Pasted image 20241124135532.png","x":600,"y":-220,"width":400,"height":102},
+		{"id":"b6ebae3518e39ec0","type":"file","file":"Attachments/Pasted image 20241124135546.png","x":600,"y":-43,"width":400,"height":173},
+		{"id":"ad602ef0ba0827aa","type":"file","file":"Attachments/Pasted image 20241124135636.png","x":-1000,"y":446,"width":400,"height":399},
+		{"id":"bd89cbdbcfe0beac","type":"file","file":"Attachments/Pasted image 20241124135644.png","x":-1420,"y":-460,"width":372,"height":400},
+		{"id":"03a3eacf6050450a","type":"file","file":"Attachments/Pasted image 20241124135659.png","x":-1431,"y":-1160,"width":383,"height":400}
+	],
+	"edges":[]
+}

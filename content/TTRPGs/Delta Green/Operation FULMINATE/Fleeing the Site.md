@@ -1,0 +1,9 @@
+- Can easily flee without [[Brandon McGill]] and suffer SAN loss described in [[Outcomes]]
+- Only road out Evergreen Road is treacherous and uncertain
+	- Even in a four-wheel drive vehicle can leave them immediately bogged down.
+- Moon Children will leap onto the car
+	- Drive at -20%
+		- Fail will allow most of the children to swarm the car
+		- Drive at -40% or go off road
+		- Make quick work of the vehicle
+- [[The Stranger]] will try to possess one of the Agents.

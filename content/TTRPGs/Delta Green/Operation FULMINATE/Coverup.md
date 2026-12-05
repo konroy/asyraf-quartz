@@ -1,0 +1,11 @@
+- Can send backpackers away
+- With a plausible story, the Agents might convince witnesses that they did not see what they thought.
+- Perhaps the Stranger seen through a stormy midnight window wasn’t a Sasquatch, only a trick of light. Perhaps the Moon Children swarming the parking lot were wild dogs. Perhaps that invisible force that tore through a half-seen giant was just a flash of lightning and a tree falling. Perhaps that gunfire was just thunder. It happened so fast, after all
+- Are you sure you’re remembering it right?
+- People who stick to their stories will wind up in national news; butt of jokes; believed only by conspiracy theorist
+- If there are any deaths:
+	- Bureaucracy or Law roll to stall the regular FBI another day
+	- a Forensics roll to falsify or conceal evidence
+	- Persuade roll to talk  Keena and his rangers into cooperating
+- Might get prosecuted or fired
+- 

@@ -1,0 +1,3 @@
+- Human adventurer and the local hero of the Castillo daerah 
+- Died ten years ago with a bile seed in his stomach
+- 

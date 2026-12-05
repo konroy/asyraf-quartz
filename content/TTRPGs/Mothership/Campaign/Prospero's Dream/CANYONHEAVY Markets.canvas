@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"883a9a6d86b234e4","type":"file","file":"Attachments/Pasted image 20241124134432.png","x":-560,"y":-280,"width":865,"height":580},
+		{"id":"5020f6fef783f697","type":"text","text":"# CANYONHEAVY Markets\n- Run by Angus\n- Hacker haven and intelligence hub for [[Novos]]\n- Access is restricted but first meet at [[Stellar Burn.canvas|Stellar Burn]] for vetting","x":-1240,"y":-400,"width":463,"height":201},
+		{"id":"bc1038ded5e82774","type":"file","file":"Attachments/Pasted image 20241124134720.png","x":340,"y":-280,"width":820,"height":428},
+		{"id":"ae4365b718165dbe","type":"file","file":"Attachments/Pasted image 20241124134734.png","x":-560,"y":-680,"width":560,"height":342},
+		{"id":"5e64d9bdb872c88b","x":-1300,"y":-61,"width":700,"height":361,"type":"file","file":"Attachments/Pasted image 20241124134800.png"},
+		{"id":"7e85541b767c7244","x":-560,"y":340,"width":800,"height":742,"type":"file","file":"Attachments/Pasted image 20241124134818.png"},
+		{"id":"4130534caf8d9023","x":305,"y":340,"width":580,"height":846,"type":"file","file":"Attachments/Pasted image 20241124134834.png"},
+		{"id":"95446d95d71e84bd","x":340,"y":-1133,"width":885,"height":733,"type":"file","file":"Attachments/Pasted image 20241124134925.png"},
+		{"id":"5640aff39e57ad14","x":-1920,"y":-509,"width":575,"height":840,"type":"file","file":"Attachments/Pasted image 20241124134940.png"}
+	],
+	"edges":[]
+}

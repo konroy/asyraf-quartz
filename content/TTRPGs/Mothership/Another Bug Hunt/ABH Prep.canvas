@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"c26dfb2dcde5d73b","type":"file","file":"Attachments/abh-visual-aids-v0-mgo6f5lmzpxc1.webp","x":-2120,"y":260,"width":740,"height":555},
+		{"id":"84138321189a70fa","type":"file","file":"Attachments/abh-visual-aids-v0-xiimp5lmzpxc1.webp","x":-2180,"y":-760,"width":712,"height":400},
+		{"id":"bbc5bdc28baf5b6c","type":"file","file":"Attachments/abh-visual-aids-v0-ox5hf5lmzpxc1.webp","x":-2134,"y":-300,"width":620,"height":465},
+		{"id":"c0f4cff619b570fc","type":"file","file":"Attachments/Pasted image 20250426155003.png","x":-1260,"y":-920,"width":249,"height":400},
+		{"id":"243cef6f5d6dff0d","type":"file","file":"Attachments/Pasted image 20250426155715.png","x":-1900,"y":880,"width":400,"height":318},
+		{"id":"580acab3f8b82a9b","type":"file","file":"Attachments/another-bug-hunt-greta-base-map-v0-yih07lb6kiqc1.webp","x":-320,"y":-2277,"width":3300,"height":3515},
+		{"id":"f86e2f18fa91a242","type":"file","file":"Attachments/Pasted image 20250426155839.png","x":1920,"y":640,"width":400,"height":388},
+		{"id":"fe1daf386da18787","type":"file","file":"Attachments/Pasted image 20250426155901.png","x":2800,"y":-446,"width":600,"height":1086},
+		{"id":"7ead91907bd1d3b9","type":"file","file":"Attachments/Pasted image 20250426155931.png","x":3440,"y":-446,"width":400,"height":248},
+		{"id":"6c553560cc3afcbc","type":"file","file":"Attachments/Pasted image 20250426155945.png","x":3440,"y":-131,"width":400,"height":371},
+		{"id":"298c174affcbb0de","type":"file","file":"Attachments/Pasted image 20250426160149.png","x":160,"y":100,"width":500,"height":1077},
+		{"id":"63b2c8d5c43f5f87","type":"link","url":"https://docs.google.com/spreadsheets/d/1lz70979Y0Fu-bNimrnmrHGSvc933nsCApcHZrHBkDs0/edit?gid=917362198#gid=917362198","x":-1868,"y":-1440,"width":400,"height":400},
+		{"id":"849ba9e86933910f","type":"file","file":"Attachments/Pasted image 20250426160208.png","x":-520,"y":-757,"width":400,"height":238},
+		{"id":"903cb6a2fc0966cd","type":"file","file":"Attachments/Pasted image 20250426160232.png","x":2980,"y":-2120,"width":578,"height":1188},
+		{"id":"c1c0bfb412143aab","type":"file","file":"Attachments/Pasted image 20250426160244.png","x":3640,"y":-2120,"width":400,"height":307},
+		{"id":"035da323041c99ea","type":"file","file":"Attachments/Pasted image 20250426160257.png","x":-1260,"y":100,"width":849,"height":1074},
+		{"id":"6a44153a5381dd98","type":"file","file":"Attachments/Pasted image 20250426160313.png","x":1330,"y":-2880,"width":640,"height":891},
+		{"id":"4168594b52604404","type":"file","file":"Attachments/Pasted image 20250426160329.png","x":-920,"y":-2760,"width":540,"height":360},
+		{"id":"b0753c090897d24f","type":"file","file":"Attachments/Pasted image 20250426160342.png","x":-1011,"y":-2314,"width":835,"height":1394},
+		{"id":"724402a2bff35717","type":"file","file":"Attachments/Pasted image 20250426160400.png","x":40,"y":-3302,"width":880,"height":1444}
+	],
+	"edges":[]
+}

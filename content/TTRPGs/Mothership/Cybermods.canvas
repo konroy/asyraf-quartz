@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"fb97ff43c5b34c6d","type":"text","text":"Found in A Pound Of Flesh","x":-720,"y":-460,"width":250,"height":60},
+		{"id":"c1a57c6b0b09989d","type":"text","text":"Two types of Cyberware\n- Slickware\n\t- Software installed using a slicksocket\n- Cyberware\n\t- Hardware installed to your body","x":-720,"y":-380,"width":250,"height":300},
+		{"id":"f1f14be24334525d","type":"text","text":"## How many cybermods can I install?\n- Cyberware\n\t- 1 slot every 10 strength (rounded down)\n- Slickware\n\t- 1 slot every 10 intellect (rounded down)","x":-440,"y":-460,"width":360,"height":280},
+		{"id":"9b2c1c1ff5bb18c1","type":"text","text":"# Installing Cybermods\n## Cyberware\n- Body save at +\n\t- Mod installed but Xd10 damage X means number of slots being installed\n\t- Gain Malfunction\n\t- Critical Failure gain Mutation\n\t\t- Panic check\n\t- Critical Success reduce stress by 1d5\n\n## Slickware\n- Sanity save at +\n\t- Installed but take Stress equal to slots installed\n\t- Critical failure reduce Sanity by slickware slots\n\t\t- Malfunction + Panic Check\n\t- Critical Success reduce stress by 1d5","x":-40,"y":-476,"width":460,"height":556},
+		{"id":"04a9fea98c8ed4e9","type":"file","file":"Attachments/Pasted image 20241116173230.png","x":-720,"y":-40,"width":340,"height":844},
+		{"id":"1eb0b296d8568082","type":"file","file":"Attachments/Pasted image 20241116173257.png","x":440,"y":-476,"width":399,"height":103},
+		{"id":"caa358fdbad56359","type":"file","file":"Attachments/Pasted image 20241116173522.png","x":440,"y":-330,"width":399,"height":132},
+		{"id":"c5fe4b40201c4937","type":"file","file":"Attachments/Pasted image 20241116173548.png","x":440,"y":-160,"width":400,"height":190},
+		{"id":"600f3c27f21e563b","type":"file","file":"Attachments/Pasted image 20241116173614.png","x":-360,"y":168,"width":320,"height":636},
+		{"id":"d3aabbb549948789","type":"file","file":"Attachments/Pasted image 20241116173703.png","x":20,"y":140,"width":400,"height":322},
+		{"id":"27ed0b5c97f3d3dc","type":"file","file":"Attachments/Pasted image 20241116173714.png","x":440,"y":145,"width":813,"height":317},
+		{"id":"78c14b4fec5c750c","type":"file","file":"Attachments/Pasted image 20241116173728.png","x":20,"y":486,"width":400,"height":336}
+	],
+	"edges":[]
+}

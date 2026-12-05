@@ -1,0 +1,6 @@
+- 50-year old Latina man
+	- Bribed by Benthic 
+	- HUMINT to see hes nervous, Persuade to tell him the truth if they provide him cover
+		- Says that he has seen one or two people with underwater hazmat suits coming out late at night
+		- No idea what they are doing. Usually researchers would just take water samples.
+		- Can pinpoint where exactly it is.

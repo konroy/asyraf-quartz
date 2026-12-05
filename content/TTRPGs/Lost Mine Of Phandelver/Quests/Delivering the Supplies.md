@@ -1,0 +1,8 @@
+- [[Elmar Barthen]] pays amount (10gp to each character) and take possession of the wagon and its supplies
+- If told [[Gundren Rockseeker]] is captured he is sad and encourage the PCs to rescue him.
+	- Consider him a friend and excited about opening a new mine.
+- DC 15 Intelligence
+	- Relate info first two paragraphs of Background section
+- Mention 2 more Rockseeker brothers, [[Nundro Rockseeker ]]and [[Tharden Rockseeker]].
+- Hasn't seen them in a while and expects them to come back to resupply any time now!
+- Does not know that [[Tharden Rockseeker]] is dead and [[Nundro Rockseeker]] is a prisoner in the mine.

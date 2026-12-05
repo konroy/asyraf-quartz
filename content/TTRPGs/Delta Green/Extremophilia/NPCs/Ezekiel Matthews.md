@@ -1,0 +1,10 @@
+- Staff of Phenomen-X.com 
+- Will be around the Pit/the hospital/or the LCSO
+- Has been hearing of people wearing hazmat suits running around in town
+- Is here to get the latest scoop
+	- Is convinced some sort of bio-weapon is unleashed onto Montana
+	- Can be giving clues onto Benthic if promised to be given the scoop
+		- While at night saw 2 people in like underwater hazmat suits near the Pit
+		- [[Linda Peterson]] and [[Robert Deer]]
+		- I tried to mess around with Benthic network... It seems like they keep it all locally. Heck they might even just store everything on hard drives!
+- Play it like Malekai from Vibechete

@@ -1,0 +1,2 @@
+- Is pretty much dead; just a host for the WORM
+- Bought the drugs from THE DEALERS a week ago

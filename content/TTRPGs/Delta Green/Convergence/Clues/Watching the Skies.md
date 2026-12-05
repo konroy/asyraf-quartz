@@ -1,0 +1,5 @@
+- Can take turns watching the skies at night
+- Search roll
+	- Spots them; many-coloured lights pulsing in irregular patterns across the sky
+	- Try to follow it will quickly disappear; 0/1 SAN from unnatural
+	- If quick in a fast vehicle can take them to [[The Barn]]

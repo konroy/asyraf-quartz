@@ -1,0 +1,5 @@
+- Can go to [[Phandalin]] and get paid by [[Barthen's Provisional]]
+- If rescue [[Sildar Hallwinter]] can then appreciate an escort to [[Phandalin]]
+- Character bg might prompt them to seek out specific NPCs in town
+- Might even go straight to [[Cragmaw Castle]]
+- **Level up from 1 to 2**

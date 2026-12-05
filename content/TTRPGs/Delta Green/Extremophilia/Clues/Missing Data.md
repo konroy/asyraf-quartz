@@ -1,0 +1,6 @@
+- All data is now with an Akiaso courier driving a Sedan. Will be off when Agents arrived
+- Need to recover security footage and CS rolls to get the match of the Sedan
+- Will be then detained by Border Patrol saying otw to Singapore
+- Drives reveal all the information that Agents failed to get from the scenes
+- Will be handled by WOLF saying that any further Akiaso research is being barred
+- Told to store everything at the Green Box but will be handed over back to Akiaso later

@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"92521a0a5ed3ca5a","type":"text","text":"# Deadline\nOne of the many residential districts of the Dream\n\n## Notable features\nMahjong Club\n500cr buy-in. No androids allowed.\nMama’s Game\n\nArmory\n30% chance of having a given weapon in stock.\nGUN$\n\nHunglung Base\nSecret insurgent cell hideout. Roll again to see what the “front” operation is.\nArco-op\n500cr/month + 20hrs of co-op work/week.\nElysium Dreams\n\nOutfitter\nSells clothing and standard equipment.\nThe Spacer Supply Co\n\nCapsule Hotel\n100cr/night. Rest Saves are at -.\nStop ‘n’ Pop\n\nHostel\n1cr/night. Roll Station Encounter (pg. 41).\nThe Beat\n\nBoxing Gym\n50cr/month Strength Check: Success grants [+] on 1d5 future Strength Checks (max 1/mo).\n\nRation Line\n1 ration/day for free. Line takes 1d5 hours.\nLine 12\n\nCabaret\n200cr cover + drinks. Shows are 1-2 hours.\nFem Fatale","x":-720,"y":-500,"width":760,"height":1000},
+		{"id":"e7b694b54fa63df9","type":"text","text":"# Smells of the City\nlatex & rubber","x":100,"y":-513,"width":320,"height":113},
+		{"id":"33a648ac02692976","type":"text","text":"# DEADLINE","x":-720,"y":-620,"width":250,"height":60},
+		{"id":"1d0d97839217ac9a","type":"text","text":"# Sights of the City\nrivers of trash race along in the choked gutters\nThe flashing orange lights of a fat, dirty-yellow street sweeping remote\n\n","x":100,"y":-180,"width":400,"height":140},
+		{"id":"1e0175aa23d30cc8","type":"text","text":"# Sounds of the City\nSplashing water \nGroup Chanting\nAn Impromptu rave","x":100,"y":-360,"width":413,"height":131}
+	],
+	"edges":[]
+}

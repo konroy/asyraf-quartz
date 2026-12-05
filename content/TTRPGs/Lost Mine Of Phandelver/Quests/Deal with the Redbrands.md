@@ -1,0 +1,5 @@
+- Daran is concerned about the [[Redbrand Ruffians]]
+- Wants PC to deal with them
+- Tells them they have a leader [[Glasstaff]].
+- Know they hang around [[The Sleeping Giant]] 
+	- Can also tell them that their main safehouse is [[Tresendar Manor]].

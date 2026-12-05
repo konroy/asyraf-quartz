@@ -1,0 +1,3 @@
+- Probably have them redirect ke [[The Stonehill Inn]] 
+- [[Redbrand Ruffians]] encounter if need be
+- Finding Cregmaw Castle.

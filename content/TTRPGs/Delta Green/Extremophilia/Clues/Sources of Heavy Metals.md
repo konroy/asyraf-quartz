@@ -1,0 +1,3 @@
+- Easy Internet search points the only major source of heavy metals is [[Oakland Pit]]
+- Asking LCSO says that the deputy that patrols the area is healthy and has reported no trouble. See [[Deputy Konopka]]
+- [[EPA Gabrielle Fults]] suspects that Jacob was somehow exposed to the substances of the pit but have no evidence so far. They say they found no contamination in Jacob's home.

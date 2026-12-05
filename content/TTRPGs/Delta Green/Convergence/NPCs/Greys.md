@@ -1,0 +1,1 @@
+- thin, short humanoids with large black eyes and hairless skin.

@@ -1,0 +1,1 @@
+Workers at Elysium Station is on strike! Maybe due to Ypsilon 14 is destroyed

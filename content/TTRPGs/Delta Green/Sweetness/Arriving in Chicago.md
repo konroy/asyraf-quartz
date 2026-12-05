@@ -1,0 +1,2 @@
+- Cut to Chicago Illinois. Shots of people in outer wear clothing, scenes of the red autumn leaves. You can even see some families starting to do Halloween prep.
+- As you exit the plane the cold Autumn breeze hits you in the face.

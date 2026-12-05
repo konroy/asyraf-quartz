@@ -1,0 +1,3 @@
+- Will point to some UFO guy coming to town about 2 and a half weeks ago
+- Theres also another UFO guy; works for the wacko TV show Phenomen-X; always gone to [[Merle's Country Bunker]]
+- Says he might be in [[Merle's Shut-Eye]]

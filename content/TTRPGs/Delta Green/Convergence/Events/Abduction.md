@@ -1,0 +1,17 @@
+- Randolph
+- Pick one of the Agents to get abducted
+	- If they go alone;
+	- If they have any major injuries
+	- Luck roll
+	- Probably Zim
+- Organs, liver and kidney replaced with more efficient ones
+	- Surgery or Medicine with XRAY to reveal the truth
+- Will also pretty much heal any disabilities the Agents might have
+- Agents will never have to poop again. 
+- Agent rarely feels hungry but constantly need to drink.
+	- Their urine looks weird; plenty of unusual and disturbing colorations
+- If agents continue eating normally; weight will start to pile up
+	- What weight that should take months to take on will take only dayse
+- Once realize; 1/1d6 SAN from the unnatural while 0/1 SAN for companion
+- Best time to use during spray alone.
+- Probably Erebus

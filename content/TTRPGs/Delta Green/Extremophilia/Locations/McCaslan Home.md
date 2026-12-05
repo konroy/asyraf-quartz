@@ -1,0 +1,7 @@
+- A condominium near the airport where the agents landed
+- Its a complete mess and it seems earthy and fungal.
+- Also [[Contagion]] vector
+- Searching the house yields a few clues
+	- A legal pad with notes about finding "the tape" and learning "the song of the star people"
+	- A crude but easily identified drawing of [[Devils Tower]]
+	- I saw a vision of me vomitting on some police officer. This attracted government agents that will lead me to the tape...

@@ -1,0 +1,4 @@
+- Did the Chimera encounter in Icespear Peak
+- Gone to Thundertree 
+- Nearly died! (Daniel character should have died but bagi chance)
+- Went to sleep at the Druid punya place 

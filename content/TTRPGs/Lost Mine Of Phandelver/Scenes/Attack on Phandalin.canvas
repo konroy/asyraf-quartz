@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"fc6dffe64172ac6c","type":"file","file":"Attachments/Pasted image 20241201215702-1.webp","x":-500,"y":-340,"width":185,"height":400},
+		{"id":"8843f85d995c8059","type":"text","text":"https://www.dndbeyond.com/characters/61359082","x":-125,"y":-26,"width":250,"height":60},
+		{"id":"9d010a0c22f4999f","type":"text","text":"https://www.worldanvil.com/block/1043625","x":-175,"y":118,"width":250,"height":60}
+	],
+	"edges":[]
+}

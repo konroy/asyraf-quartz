@@ -1,0 +1,6 @@
+- 35 white male with a blond buzz cut
+- Assigning to the Agents to help/hinder them.
+- Is to keep an eye with the Agents
+- Does his best to persuade the agents to keep him around.
+- Might be a replacement agent
+- Can be persuaded to go against Potter if can relate Jacob death's to Benthic and the Sheriff.

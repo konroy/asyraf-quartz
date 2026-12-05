@@ -1,0 +1,4 @@
+- ==INT 14 or 20% in Construction or Craft ==that the house have an outhouse but also a septic tank?
+- Tank much larger than necessary for a cabin 
+- Interior is dark and slightly damp
+- Anyone putting light will see Marlene, [[The Thing In The Tank]]

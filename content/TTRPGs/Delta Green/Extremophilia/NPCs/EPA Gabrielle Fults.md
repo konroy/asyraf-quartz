@@ -1,0 +1,7 @@
+- 33 year old white woman
+- More on the roads that Jacob patrolled in
+- Can be contacted using the phone
+- Can give hints to the [[Oakland Pit]]
+- Sees protecting the environment in a capitalist view
+- Can be tricked or talked to helping Agents to cover up the environmental impact
+	- As long as she thinks its not immediately dangerous

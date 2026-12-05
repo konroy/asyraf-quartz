@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"0aa3e063192b8fd7","type":"text","text":"# Setup\nAfter a few weeks R&R Ashraf will come to the PCs at the Stellar Burn and offer them a job.\n\nFlysafe insurance wants them to get the black box of the ship Year Of The Rat, a ship that recently appeared on the Junkyard. \n\nHave a meeting with the handler soon, [[Fia Vogel]]\n\nWill give them blueprint of the ship and loan them a ship if they don't have one.","x":-840,"y":-320,"width":420,"height":380},
+		{"id":"cfb12c4db0e96904","type":"file","file":"Attachments/Pasted image 20241117140356.png","x":-400,"y":-320,"width":602,"height":160},
+		{"id":"23c27fdf89ffd528","type":"file","file":"Attachments/Pasted image 20241117140542.png","x":-400,"y":-130,"width":400,"height":158},
+		{"id":"7feea42654ca4696","type":"file","file":"Attachments/Pasted image 20241117120556.png","x":-840,"y":80,"width":1047,"height":500},
+		{"id":"e222497f5775fd57","type":"file","file":"Attachments/Pasted image 20241117120654.png","x":220,"y":80,"width":400,"height":326},
+		{"id":"9ef1a080f5101494","type":"file","file":"Attachments/Pasted image 20241117141215.png","x":262,"y":-702,"width":358,"height":730},
+		{"id":"9a418899f9d9816c","type":"file","file":"Attachments/Pasted image 20241117141236.png","x":700,"y":-936,"width":1889,"height":1342},
+		{"id":"f914e0a3836ce4b5","type":"file","file":"Attachments/Pasted image 20241222140012.png","x":220,"y":-880,"width":400,"height":107},
+		{"id":"abaaa5f38e3f1581","type":"text","text":"The 3 vault keys:\nCaptain in Captain Quarters\nEngineer in Engines\nFloor boss in Imperial Suite\n\nThe 3 vault doors:\nVault\nHelm\nSecurity","x":827,"y":481,"width":533,"height":299},
+		{"id":"e0648d222ccf4065","type":"file","file":"Attachments/Pasted image 20260131105526.png","x":-840,"y":640,"width":700,"height":407}
+	],
+	"edges":[]
+}

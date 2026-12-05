@@ -1,0 +1,4 @@
+- [[Harbin Wester]] is looking for people to scout near Wyvern Tor for people have reports orcs
+- 200 GP reward to take care of the problem.
+- [[Hamun Kost]] also ask to deal with the orcs
+- See [[Wyvern Tor]]

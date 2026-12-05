@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"ec5ba0c3484608ff","type":"text","text":"- Dark and smoky\n- Strobing lights and flashing laser\n- Security is Gundrones and Tempest Co. Probies","x":-660,"y":-440,"width":300,"height":160},
+		{"id":"4585c2c2158c3a31","type":"text","text":"## Sem's Bar (Club Level)\n- Run by Jury \"Sem\" Semenov\n- Refer to drinks and services provided\n\t- Sem will give rumor if bought a drink\n- Going upstairs need retina scanned if not gundrones alerted\n\n## Heaven (Upper Level)\n- Overlooks the bar and dance floor\n- Contains private booths with sonic muting\n\n## The Ecstacy (Lower Level)\n-  Indyl's domain\n- Companionship can be bought\n- 100cr entry fee","x":-340,"y":-440,"width":560,"height":500},
+		{"id":"f1fa0cdbc67dc5fd","type":"file","file":"Attachments/Pasted image 20241116164915.png","x":-292,"y":-900,"width":212,"height":400},
+		{"id":"2b64cd60bb5eac7d","type":"file","file":"Attachments/Pasted image 20241116165030.png","x":-20,"y":-1040,"width":232,"height":540},
+		{"id":"026173951b2c2466","type":"file","file":"Attachments/Pasted image 20241116165049.png","x":260,"y":-610,"width":840,"height":660},
+		{"id":"c8de08fb6d373220","type":"file","file":"Attachments/Pasted image 20241116165104.png","x":260,"y":100,"width":840,"height":679},
+		{"id":"ade6028435cc9bed","type":"file","file":"Attachments/Pasted image 20241116165120.png","x":281,"y":-960,"width":797,"height":300},
+		{"id":"36311102c934e457","type":"file","file":"Attachments/Pasted image 20241116161927.png","x":-340,"y":120,"width":400,"height":340}
+	],
+	"edges":[
+		{"id":"d434168e993da88f","fromNode":"4585c2c2158c3a31","fromSide":"top","toNode":"f1fa0cdbc67dc5fd","toSide":"bottom"},
+		{"id":"015b0044e46d9618","fromNode":"4585c2c2158c3a31","fromSide":"top","toNode":"2b64cd60bb5eac7d","toSide":"bottom"}
+	]
+}

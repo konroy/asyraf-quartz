@@ -1,0 +1,9 @@
+- Sleazy paranormal tv show on MTV late nights
+- Frank and his intern has been here for 3 days but haven't found anything concrete
+- Will be gone in 2 days
+- If heard some FBI agents are in town asking about UFOs
+	- Frank will be around town stalking the agents and asking them wtf they doing
+	- On 3rd day a TV crew arrives, then will start filming them
+- Cannot confiscate the video tapes; not legally anyway
+- Crew wants FBI agents to attack them about UFOs
+- Mostly harmless; just gets in the way
