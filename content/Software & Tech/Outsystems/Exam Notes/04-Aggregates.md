@@ -24,11 +24,14 @@ Visual query that fetches data from Entities (sources, filters, sorting). No SQL
 
 ## Advanced
 - **Multiple sources**: joins auto-created when entities are related.
-  | Join | Result |
-  |---|---|
-  | **Only With** (inner) | only rows with match in both |
-  | **With or Without** (left) | all rows from left even if no match right (right attrs null/default) |
-  | **With** (full outer) | all rows from both |
+
+![[Pasted image 20261206003621.png]]
+
+| Join in ODC         | Join in SQL     | Result                                                               |
+| ------------------- | --------------- | -------------------------------------------------------------------- |
+| **Only With**       | Inner Join      | only rows with match in both                                         |
+| **With or Without** | Left Join       | all rows from left even if no match right (right attrs null/default) |
+| **With**            | Full Outer Join | all rows from both                                                   |
 - **Hide columns**: preview only; **does not affect output**. Attributes actually used outside the aggregate decide which columns are fetched.
 - **Calculated attributes**: expression from attributes in the same aggregate, built-ins (`CurrDate()`, `DiffDays()`), variables; become part of output.
 - **Aggregating (Group By)**: group rows, apply Sum / Average / Min / Max / Count. **Only grouped and aggregated columns are in the output.**
