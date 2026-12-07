@@ -18,7 +18,7 @@
 - `Length` property = max chars of Text. `Label` = UI display name; `Label (plural)` set in Entity Editor.
 
 ## Entity Actions (auto-created, **cannot be modified**)
-- Create: `CreateCustomer`, `CreateOrUpdateCustomer`, `CreateOrUpdateAllCustomers` (slides: `...SomeCustomers`)
+- Create: `CreateCustomer`, `CreateOrUpdateCustomer`, `CreateOrUpdateSomeCustomers`
 - Retrieve: `GetCustomer`
 - Update: `UpdateCustomer`
 - Delete: `DeleteCustomer`, `DeleteAllCustomers`
