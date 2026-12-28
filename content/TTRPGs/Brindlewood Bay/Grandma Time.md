@@ -72,10 +72,13 @@ Did Kat forget to mark a crown? -- During the fire?
 	- He was captured by the Midwives and kept in the Old Church 
 	- In the office there is a secret passageway to dungeons of the Old Church. 
 	- Who else is there?
-		- Grace Billingsley; She is nearly dead due to her condition
+		- A room full of Mannequins 
+			- Where the servitor is
+			- David Krause , Mort, Coco Vidal, Melanie Blair
 		- Sheriff Wyman; He has been turned into a harmless Servitor: He is now a small Person with goat horns and hooves.
 	- A [[Servitor]] stalks these prisons
 - If they do not go to the museum again; Burn it!
+- Church is burning, The cult destroying their tracks. 
 ## The Maven Themselves
 Mabel
 - Amy -> In-law

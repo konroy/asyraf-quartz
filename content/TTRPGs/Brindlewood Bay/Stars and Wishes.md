@@ -155,3 +155,16 @@ Stars: Rumi Talu.
 - Joe
 	- S: NPCs stuff is great. Not all insane. Mystery now is blending into the void Dr Edwards is kinda tied into it.
 	- W: 
+
+## Session 14
+- S: Cut to commercial
+- W: Mystery took a hit because of cult stuff
+- Joe
+	- S: Cult stuff
+	- W: Mystery
+- Aisya
+	- S: More cults, portal, Julie Goop arrested, got to do commercial
+	- W: All 4 of them
+- Kat
+	- S: More cults, portal, little tiny Sheriff goat, cut to commercial
+	- W: Did a better commercial, piecing together 
